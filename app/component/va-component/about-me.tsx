@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
-import shamir from "@/public/shamir.jpg"
+import shamir from "@/public/shamir.png"
 import { FaCalendarCheck, FaKeyboard, FaLaptopCode, FaHeadset, FaBolt, FaUserCog } from "react-icons/fa";
 
 export default function AboutMe() {

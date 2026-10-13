@@ -5,7 +5,7 @@ import { Switch } from "@/components/ui/switch";
 import { ArrowUpRight, Briefcase, Cpu, FolderOpen, Mail, MapPin, StarHalf, Sun, User, AlertTriangle, Shield, AlertCircle, Cloud, Layers, Activity, Star, Award, Globe, Eye, Heart, Phone, Github, Linkedin, Facebook } from "lucide-react";
 import { Moon } from "lucide-react";
 import Image from "next/image";
-import shamir from "@/public/images/shamir.jpg";
+import shamir from "@/public/images/shamir.png";
 import { Badge } from "@/components/ui/badge";
 import verified from "@/public/images/verified.png";
 import { 
@@ -296,7 +296,7 @@ export default function Home() {
       date: "July 2026 – October 2026",
       title: "Software Engineer | Sprobe Inc.",
       description:
-        "Experienced with Docker, AWS EC2, and GitHub Actions CI/CD, using them to deploy and maintain Puntos, a React Native/Expo mobile loyalty app with Laravel REST APIs and PostgreSQL.",
+        "Led mobile and backend development with React Native, Expo, Laravel, and PostgreSQL. Automated frontend and backend tests, Android builds, Docker publishing, and AWS EC2 deployments with GitHub Actions. Resolved UAT defects and Gradle build issues, and supported release checks, documentation, and rollback planning.",
     },
     {
       date: "February 2026 – May 2026",
@@ -656,7 +656,7 @@ export default function Home() {
                 </p>
                 <span className="opacity-60 text-xs"></span>
                 <p>
-                  At Sprobe Inc., I served as the primary developer for Puntos, a mobile loyalty application. I enjoy automation, especially CI/CD, and have had fun deploying and maintaining Dockerized services on AWS EC2 with GitHub Actions.
+                  At Sprobe Inc., I served as Technical Lead and Lead Developer, working across mobile development, Laravel APIs, testing, and cloud deployment. I built CI/CD workflows with GitHub Actions, managed Android releases and Docker images, and deployed and maintained services on AWS EC2.
                 </p>
                 <span className="opacity-60 text-xs"></span>
                 <p>
