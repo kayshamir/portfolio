@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kay Shamir L. Besin | Software Engineer",
-  description: "Software engineer and cloud and DevOps enthusiast based in Cebu City, Philippines.",
+  title: "Kay Shamir L. Besin | Mobile App Developer",
+  description: "Kay Shamir L. Besin is a mobile app developer in Cebu City, Philippines, building iOS and Android apps with React Native and Expo.",
 };
 
 export default function RootLayout({

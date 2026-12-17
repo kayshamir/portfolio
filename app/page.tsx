@@ -2,10 +2,10 @@
 import { useEffect, useState, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
-import { ArrowUpRight, Briefcase, Cpu, FolderOpen, Mail, MapPin, StarHalf, Sun, User, AlertTriangle, Shield, AlertCircle, Cloud, Layers, Activity, Star, Award, Globe, Eye, Heart, Phone, Github, Linkedin, Facebook } from "lucide-react";
+import { ArrowUpRight, Briefcase, Cpu, FolderOpen, Mail, MapPin, Code2, Sun, User, AlertTriangle, Shield, AlertCircle, Cloud, Layers, Activity, Star, Award, Globe, Eye, Heart, Phone, Github, Linkedin, Facebook } from "lucide-react";
 import { Moon } from "lucide-react";
 import Image from "next/image";
-import shamir from "@/public/images/shamir.png";
+import shamir from "@/public/images/kay-shamir-besin.jpeg";
 import { Badge } from "@/components/ui/badge";
 import verified from "@/public/images/verified.png";
 import { 
@@ -293,6 +293,12 @@ export default function Home() {
 
   const experienceTimeline = [
     {
+      date: "November 2026 – Present",
+      title: "Mobile App Developer",
+      description:
+        "Published apps on the Apple App Store and Google Play Store. Built them from scratch with React Native and Expo, integrated Supabase and RevenueCat, and automated tests with Maestro. Managed builds, submissions, and over-the-air updates with EAS.",
+    },
+    {
       date: "July 2026 – October 2026",
       title: "Software Engineer | Sprobe Inc.",
       description:
@@ -302,7 +308,7 @@ export default function Home() {
       date: "February 2026 – May 2026",
       title: "Software Engineer Intern | Sprobe Inc.",
       description:
-        "Served as the technical lead for the group, coordinating implementation and supporting delivery across the team.",
+        "Served as the technical lead for the group, coordinating implementation and supporting delivery across the team. Built mobile features with React Native and Expo and developed APIs with Laravel and PostgreSQL. Automated tests and Android builds with GitHub Actions and fixed bugs reported during user acceptance testing.",
     },
     {
       date: "August 2025 – July 2026",
@@ -321,11 +327,11 @@ export default function Home() {
   const portfolioTechStack = [
     { label: "Languages", items: ["JavaScript", "TypeScript", "PHP", "SQL", "Python", "Java", "C", "C#", "HTML/CSS"] },
     { label: "Frameworks & Runtimes", items: ["React", "React Native", "Expo", "Next.js", "Laravel", "Node.js", "Flask", "ASP.NET"] },
-    { label: "Cloud & DevOps", items: ["AWS EC2", "Docker", "GitHub Actions", "CI/CD", "Render", "Vercel", "Netlify", "Railway"] },
+    { label: "Cloud & DevOps", items: ["EAS Build", "EAS Update", "EAS Submit", "AWS EC2", "Docker", "GitHub Actions", "CI/CD", "Render", "Vercel", "Netlify", "Railway"] },
     { label: "Testing & Automation", items: ["PHPUnit", "Playwright", "Maestro", "Testim"] },
     { label: "API Tools", items: ["Apidog", "Postman"] },
     { label: "Databases & Backend Platforms", items: ["PostgreSQL", "SQLite", "Supabase"] },
-    { label: "Libraries & Integrations", items: ["Zustand", "React Query", "Mapbox", "Google Maps", "PayMongo"] },
+    { label: "Libraries & Integrations", items: ["RevenueCat", "Zustand", "React Query", "Mapbox", "Google Maps", "PayMongo"] },
     { label: "UI & Design", items: ["Tailwind CSS", "Bootstrap", "shadcn/ui", "TweakCN", "Aceternity UI", "Magic UI", "Figma"] },
     { label: "Development Tools", items: ["Git", "GitHub", "Vite", "VS Code", "Visual Studio", "PyCharm", "IntelliJ"] },
   ];
@@ -534,7 +540,7 @@ export default function Home() {
     <div className="relative">
     <main className="min-h-screen flex items-start md:items-start justify-center px-4 sm:px-6">
       <div className="w-full max-w-5xl flex flex-col p-4 sm:p-6 md:p-10 rounded-lg gap-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] gap-4 sm:gap-6">
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-4 items-center sm:items-start">
             <div
               className="flex-shrink-0 flex justify-center sm:justify-start group relative"
@@ -545,15 +551,7 @@ export default function Home() {
                 width={150}
                 height={150}
                 sizes="(max-width: 640px) 80px, (max-width: 768px) 96px, 128px"
-                className="rounded-md border w-20 h-20 sm:w-24 sm:h-24 md:w-32 md:h-32 object-cover transition-opacity duration-300 group-hover:opacity-0"
-              />
-              <Image
-                src="/hover.png"
-                alt="Kay Shamir (Hover)"
-                width={150}
-                height={150}
-                sizes="(max-width: 640px) 80px, (max-width: 768px) 96px, 128px"
-                className="rounded-md border w-20 h-20 sm:w-24 sm:h-24 md:w-32 md:h-32 object-cover absolute top-0 left-0 transition-opacity duration-300 opacity-0 group-hover:opacity-100 pointer-events-none"
+                className="rounded-md border w-20 h-20 sm:w-24 sm:h-24 md:w-32 md:h-32 object-cover"
               />
               
               {/* <div 
@@ -563,7 +561,7 @@ export default function Home() {
                 <span className="text-xs font-semibold text-primary">{hearts}</span>
               </div> */}
             </div>
-            <div className="flex flex-col gap-2 justify-start items-center sm:items-start w-full">
+            <div className="flex flex-col gap-2 justify-start items-center sm:items-start w-full min-w-0 sm:flex-1">
               <div className="flex flex-row gap-1 items-center flex-wrap justify-center sm:justify-start">
                 <h1 className="text-xl sm:text-2xl font-bold text-secondary-foreground text-center sm:text-left">
                   Kay Shamir L. Besin
@@ -590,20 +588,15 @@ export default function Home() {
                 </a>
               </div>
               
-              <div className="flex flex-wrap items-center gap-2 justify-center sm:justify-start">
-                <Badge className="rounded-full bg-secondary text-secondary-foreground font-medium flex items-center gap-1">
-                  <Briefcase className="w-3 h-3" /> Software Engineer
+              <div className="flex w-full flex-wrap justify-center gap-2 sm:justify-start">
+                <Badge className="max-w-full whitespace-normal rounded-full bg-secondary text-secondary-foreground text-center">
+                  <Briefcase /> Mobile App Developer
                 </Badge>
-                {/* <Badge className="rounded-full bg-secondary text-secondary-foreground font-medium flex items-center gap-1">
-                  <Briefcase className="w-3 h-3" /> UI/UX Enthusiast
-                </Badge> */}
-                <Badge className="rounded-full bg-secondary text-secondary-foreground font-medium flex items-center gap-1">
-                  <StarHalf className="w-3 h-3" /> Associate UI/UX Lead
+                <Badge className="max-w-full whitespace-normal rounded-full bg-secondary text-secondary-foreground text-center">
+                  <Code2 /> Software Engineer
                 </Badge>
-              </div>
-              <div className="flex justify-center sm:justify-start w-full">
-                <Badge className="rounded-full bg-secondary text-secondary-foreground font-medium flex items-center gap-1">
-                  <Cloud className="w-3 h-3" /> Cloud & DevOps Enthusiast
+                <Badge className="max-w-full whitespace-normal rounded-full bg-secondary text-secondary-foreground text-center">
+                  <Cloud /> Cloud & DevOps Enthusiast
                 </Badge>
               </div>
             </div>
@@ -622,7 +615,7 @@ export default function Home() {
                 <Moon className="w-3 h-3 sm:w-4 sm:h-4 text-secondary-foreground" />
               </div>
             </div>
-            <div className="flex flex-col md:flex-row justify-center md:justify-end gap-2 w-full">
+            <div className="flex flex-col lg:flex-row justify-center md:justify-end gap-2 w-full">
               <Button 
                 className="gap-2 w-full md:w-auto flex items-center justify-center cursor-pointer" 
                 onClick={() => window.open("https://m.me/kxyshxmxr", "_blank")}
@@ -644,27 +637,25 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-4 sm:gap-6">
-          <div className="flex flex-col gap-4">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] gap-4 sm:gap-6">
+          <div className="flex min-w-0 flex-col gap-4">
             <div className="flex flex-col gap-2 border border-secondary rounded-lg p-4">
               <div className="flex flex-row items-center font-semibold text-secondary-foreground gap-1">
                 <User className="w-4 h-4 mr-1" /> About Me
               </div>
-              <div className="text-xs text-foreground flex flex-col space-y-1 leading-relaxed">
+              <div className="text-xs text-foreground flex flex-col gap-3 leading-relaxed">
                 <p>
-                  I am a software engineer based in Cebu City, Philippines, focused on building reliable web and mobile products. I enjoy working across frontend, backend, and deployment layers—from designing interfaces to shipping APIs and production services.
+                  I’m a software engineer and mobile app developer based in Cebu City, Philippines. I’ve built iOS and Android apps from scratch with React Native, Expo, and TypeScript and published them on the Apple App Store and Google Play Store.
                 </p>
-                <span className="opacity-60 text-xs"></span>
                 <p>
-                  At Sprobe Inc., I served as Technical Lead and Lead Developer, working across mobile development, Laravel APIs, testing, and cloud deployment. I built CI/CD workflows with GitHub Actions, managed Android releases and Docker images, and deployed and maintained services on AWS EC2.
+                  I’ve connected mobile apps to Supabase, added Google and Apple sign-in, and integrated RevenueCat for in-app purchases and subscriptions. I use Maestro to test sign-in and subscription flows, and Expo Application Services (EAS) to manage builds, store submissions, and over-the-air updates.
                 </p>
-                <span className="opacity-60 text-xs"></span>
                 <p>
-                  Beyond software engineering, I am a cloud and DevOps enthusiast who enjoys making development and release workflows more dependable. I keep learning, sharing knowledge, and turning feedback into products that are useful, maintainable, and ready to grow.
+                  I’ve also led mobile and backend development, built web interfaces with React and Next.js, and developed APIs with Laravel and PostgreSQL. I use GitHub Actions to automate testing and deploy services to AWS EC2.
                 </p>
               </div>
             </div>
-            <div className="flex flex-col gap-2 border border-secondary rounded-lg p-4">
+            <div className="lg:grow flex flex-col gap-2 border border-secondary rounded-lg p-4">
               <div className="flex flex-row items-center font-semibold text-secondary-foreground gap-1">
                 <Cpu className="w-4 h-4 mr-1" /> Tech Stack
               </div>
@@ -674,7 +665,7 @@ export default function Home() {
                     <p className="font-semibold text-xs text-secondary-foreground mb-1">{category.label}</p>
                     <div className="flex flex-wrap gap-2">
                       {category.items.map((tech) => (
-                        <Badge key={tech} className="rounded-full bg-secondary text-secondary-foreground font-medium text-xs">
+                        <Badge key={tech} className="max-w-full whitespace-normal rounded-full bg-secondary text-secondary-foreground font-medium text-xs">
                           {tech}
                         </Badge>
                       ))}
@@ -685,15 +676,15 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="flex flex-col gap-4">
-            <div className="flex flex-col gap-2 border border-secondary rounded-lg p-4">
+          <div className="flex min-w-0 flex-col gap-4">
+            <div className="lg:grow flex flex-col gap-2 border border-secondary rounded-lg p-4">
               <div className="flex flex-row items-center font-semibold text-secondary-foreground gap-1">
                 <Briefcase className="w-4 h-4 mr-1" /> Experience & Leadership
               </div>
               <div className="mt-2">
                 <ul className="space-y-3">
                   {experienceTimeline.map((item, idx) => (
-                    <li key={idx} className="group grid grid-cols-[16px_1fr] gap-3 relative">
+                    <li key={idx} className="group grid grid-cols-[16px_minmax(0,1fr)] gap-3 relative">
                       <div className="relative">
                         <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px sm:w-0.5 bg-secondary" />
                         <span
@@ -728,7 +719,7 @@ export default function Home() {
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 hover:text-primary transition"
                   >
-                    <Github className="h-5 w-5" /> <span className="ml-2">Follow me on Github</span>
+                    <Github className="h-5 w-5" /> <span className="ml-2">Follow me on GitHub</span>
                   </a>
                 </div>
                 <div className="flex flex-row p-3.5 border rounded-lg">
